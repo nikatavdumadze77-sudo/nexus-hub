@@ -54,8 +54,8 @@ export function MusicPlayer() {
       .order('created_at', { ascending: true });
 
     if (data && data.length > 0) {
-      setTracks(data);
-      setCurrentTrack(data[0]);
+      setTracks(data as any);
+     setCurrentTrack(data[0] as any);
     } else {
       await initializeSampleTracks();
     }
