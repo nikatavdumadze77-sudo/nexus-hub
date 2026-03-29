@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { LayoutDashboard, Library, Music, ChartBar as BarChart3, Settings, Sparkles } from 'lucide-react';
+import { LayoutDashboard, Library, Music, BarChart as BarChart3, Settings, Sparkles } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
 
