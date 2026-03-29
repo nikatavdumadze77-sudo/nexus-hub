@@ -75,8 +75,8 @@ export function ExamTracker() {
         .eq('date', new Date().toISOString().split('T')[0])
         .order('created_at', { ascending: true });
 
-      if (subjectsData) setSubjects(subjectsData);
-      if (goalsData) setDailyGoals(goalsData);
+     if (subjectsData) setSubjects(subjectsData as any);
+     if (goalsData) setDailyGoals(goalsData as any);
 
       if (!subjectsData || subjectsData.length === 0) {
         await initializeSampleData();
